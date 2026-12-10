@@ -1,6 +1,9 @@
 # Google AdMob
 google.com, pub-3228496555452662, DIRECT, f08c47fec0942fa0
 
+# Liftoff Monetize (bidding through AdMob), line given by Liftoff on 2026-12-10
+vungle.com, 6b1a4832379020c839a04407, DIRECT, c107d686becd2d77
+
 # Unity Ads (mediation through AdMob), copied 2026-12-07 from Unity Dashboard > Monetization > Settings > Organization
 adwmg.com, 159512, RESELLER, c9688a22012618e7
 appads.in, 106246, RESELLER
